@@ -1,0 +1,16 @@
+# venv & Python
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/
+
+# Misc
+*.log
+.env

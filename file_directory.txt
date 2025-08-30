@@ -1,0 +1,40 @@
+this is the file directory for the project: 
+VitalSense/
+├── backend/
+│   ├── __init__.py
+│   ├── main.py
+│   ├── database.py
+│   ├── models.py
+│   ├── schemas.py
+│   ├── seed.py
+│   ├── routers/
+│   │   ├── __init__.py
+│   │   ├── users.py
+│   │   ├── workouts.py       # ✅ fixed path signatures
+│   │   ├── sleep.py          # ✅ fixed path signatures
+│   │   └── feedback.py       # ✅ fixed path signatures
+│   └── alembic/
+│       ├── env.py
+│       ├── script.py.mako
+│       └── versions/
+│           └── <timestamp>_init.py
+├── rag/
+│   ├── __init__.py
+│   ├── retriever.py
+│   ├── generator.py
+│   └── fallback.py
+│   └── prompts.py
+│   └── safety.py
+├── frontend/
+│   ├── __init__.py
+│   └── app.py
+│   └── api.py
+├── tests/
+│   ├── __init__.py
+│   ├── test_smoke.py
+│   └── test_api.py
+├── .env.example
+├── requirements.txt
+├── Makefile
+├── .gitignore
+└── .pre-commit-config.yaml
