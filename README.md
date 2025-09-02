@@ -35,6 +35,20 @@ vitalsense/
 └── .pre-commit-config.yaml # Code quality hooks
 ```
 
+<img width="1914" height="957" alt="Screen Shot 2025-09-02 at 7 09 09 PM" src="https://github.com/user-attachments/assets/4f7afee8-8efc-42c6-913e-8fc05f8ab44b" />
+<img width="1922" height="949" alt="Screen Shot 2025-09-02 at 7 09 26 PM" src="https://github.com/user-attachments/assets/e9b7a0ee-bf47-4df5-b8ad-50141fd3be38" />
+
+
+https://github.com/user-attachments/assets/6beb3855-f87e-4834-95d2-01e22ef90af3
+
+
+https://github.com/user-attachments/assets/738a04e0-9ced-40a8-a715-d0295a94e281
+
+
+
+
+
+
 ## 🚀 Features
 
 ### Core Functionality
